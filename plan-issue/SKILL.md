@@ -61,7 +61,8 @@ write the plan back to the issue, and label it `planned`.
 ## Sub-issues per phase
 
 If the plan is divided into several phases (step 6), create one sub-issue per
-phase after step 9:
+phase (issue numbers must strictly follow the order of phase numbers) after
+step 9:
 
 1. For each phase, create an issue whose title is the phase title, prefixed
    with `Issue #<number>:` (the parent issue number) and `Phase <n>:`, e.g.
