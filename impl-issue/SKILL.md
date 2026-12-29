@@ -1,8 +1,9 @@
 ---
 name: impl-issue
 description: >-
-  Implement the resolution of a GitHub issue in the project repo using the gh CLI, following the plan written in the issue.
-  Use this skill whenever a request invokes it (e.g. via the /impl-issue slash
+  Implement the resolution of a GitHub issue in the project repo using the
+  gh CLI, following the plan written in the issue. Use this skill whenever a
+  request invokes it (e.g. via the /impl-issue slash
   command or an explicit mention) together with an issue number (optionally
   prefixed with #) to implement.
 ---
